@@ -22,6 +22,7 @@ const int CANVAS_WIDTH = 640;
 const int CANVAS_HEIGHT = 480;
 const double RECORD_FPS = 20.0;
 const long TAIL_HOLD_MS = 2500; // how long the finished card holds at the end of export
+const long MAX_INTER_STROKE_GAP_MS = 400; // cap on the pause replayed between strokes on export
 
 // ---------- small console helpers ----------
 
@@ -46,6 +47,47 @@ bool endsWithAny(const string& path, const vector<string>& exts) {
 
 bool looksLikeVideo(const string& path) {
     return endsWithAny(path, { ".mp4", ".avi", ".mov", ".mkv", ".wmv" });
+}
+
+// The recorder captures real elapsed time, including pauses where the pen
+// was "lifted" (finger curled) or the hand tracker briefly lost the hand
+// while you moved between letters. Replayed verbatim, those pauses can
+// stretch into long dead stretches of video, especially if tracking drops
+// out for a second or two. This keeps the timing *within* each stroke
+// completely untouched (so your actual writing speed looks natural), but
+// clamps any single gap *between* strokes down to maxGapMs, shifting every
+// timestamp after it back by the amount trimmed.
+vector<vector<RawPoint>> compressInterStrokeGaps(const vector<vector<RawPoint>>& strokes, long maxGapMs) {
+    vector<vector<RawPoint>> out;
+    out.reserve(strokes.size());
+
+    long timeShift = 0;        // cumulative ms removed so far
+    long prevStrokeEndMs = -1; // end timestamp of previous stroke, in ORIGINAL time
+
+    for (const auto& stroke : strokes) {
+        if (stroke.empty()) {
+            out.push_back(stroke);
+            continue;
+        }
+
+        if (prevStrokeEndMs >= 0) {
+            long gap = stroke.front().timestampMs - prevStrokeEndMs;
+            if (gap > maxGapMs) {
+                timeShift += (gap - maxGapMs);
+            }
+        }
+
+        vector<RawPoint> adjusted;
+        adjusted.reserve(stroke.size());
+        for (const auto& p : stroke) {
+            adjusted.push_back(RawPoint{ p.pt, p.timestampMs - timeShift });
+        }
+        out.push_back(adjusted);
+
+        prevStrokeEndMs = stroke.back().timestampMs;
+    }
+
+    return out;
 }
 
 // Minimal, unobtrusive recording indicator - just a dot, nothing else.
@@ -358,9 +400,13 @@ int main() {
         return -1;
     }
 
-    const auto& sourceStrokes = strokeLog.getStrokes();
+    const auto sourceStrokes = compressInterStrokeGaps(strokeLog.getStrokes(), MAX_INTER_STROKE_GAP_MS);
     size_t strokeIdx = 0, pointIdx = 0;
-    long totalMs = strokeLog.getDurationMs() + TAIL_HOLD_MS;
+    long lastTimestampMs = 0;
+    for (const auto& stroke : sourceStrokes) {
+        if (!stroke.empty()) lastTimestampMs = std::max(lastTimestampMs, stroke.back().timestampMs);
+    }
+    long totalMs = lastTimestampMs + TAIL_HOLD_MS;
     double frameIntervalMs = 1000.0 / RECORD_FPS;
 
     for (double t = 0; t <= totalMs; t += frameIntervalMs) {
