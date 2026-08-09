@@ -105,18 +105,37 @@
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="src\finger_tracer.cpp" />
+    <ClCompile Include="src\AudioManager.cpp" />
+    <ClCompile Include="src\Backgroundsource.cpp" />
+    <ClCompile Include="src\BirthdayCard.cpp" />
+    <ClCompile Include="src\DrawingCanvas.cpp" />
+    <ClCompile Include="src\HandTracker.cpp" />
+    <ClCompile Include="src\main.cpp" />
     <ClCompile Include="src\mp_handpose.cpp" />
     <ClCompile Include="src\MPPalmDet.cpp" />
+    <ClCompile Include="src\Particlesystem.cpp" />
+    <ClCompile Include="src\StrokeRecorder.cpp" />
+    <ClCompile Include="src\Videorecorder.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="src\AudioManager.h" />
+    <ClInclude Include="src\Backgroundsource.h" />
+    <ClInclude Include="src\BirthdayCard.h" />
+    <ClInclude Include="src\DrawingCanvas.h" />
+    <ClInclude Include="src\HandTracker.h" />
     <ClInclude Include="src\MPHandPose.h" />
     <ClInclude Include="src\MPPalmDet.h" />
+    <ClInclude Include="src\Particlesystem.h" />
+    <ClInclude Include="src\StrokeRecorder.h" />
+    <ClInclude Include="src\Videorecorder.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="src\handpose_estimation_mediapipe_2023feb.onnx" />
     <None Include="src\palm_detection_mediapipe_2023feb.onnx" />
     <None Include="src\palm_anchors.inc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="src\CMakeLists.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
