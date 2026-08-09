@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="fingertracer/fingertracer.vcxproj" Id="96de871d-a75a-4f18-8b5e-e27bb8d3b969" />
+</Solution>
