@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Finger Tracer">
+<title>Finger Tracer — Draw a birthday card in the air — hand tracking</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0a0e1a"/><stop offset="1" stop-color="#121a30"/>
+</linearGradient>
+<pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+<path d="M64 0H0V64" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+</pattern>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#ff6eb4" stop-opacity=".32"/><stop offset="1" stop-color="#ff6eb4" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1280" height="640" fill="url(#bg)"/>
+<rect width="1280" height="640" fill="url(#grid)"/>
+<circle cx="1170" cy="80" r="360" fill="url(#glow)"/>
+<circle cx="1170" cy="80" r="230" fill="none" stroke="#ff6eb4" stroke-opacity=".35" stroke-width="2"/>
+<polyline points="980.0,270.0 980.1,268.5 980.8,263.9 982.8,256.9 986.4,247.9 992.1,237.8 1000.0,227.4 1010.2,217.8 1022.5,209.7 1036.6,203.9 1051.9,201.0 1067.9,201.4 1083.9,205.0 1099.1,211.9 1112.8,221.7 1124.2,233.9 1132.8,248.1 1138.2,263.6 1140.0,280.0 1138.2,296.7 1132.8,313.3 1124.2,329.5 1112.8,345.2 1099.1,360.4 1083.9,375.0 1067.9,389.1 1051.9,402.8 1036.6,416.1 1022.5,428.9 1010.2,441.1 1000.0,452.6 992.1,463.0 986.4,472.2 982.8,479.7 980.8,485.3 980.1,488.8 980.0,490.0 979.9,488.8 979.2,485.3 977.2,479.7 973.6,472.2 967.9,463.0 960.0,452.6 949.8,441.1 937.5,428.9 923.4,416.1 908.1,402.8 892.1,389.1 876.1,375.0 860.9,360.4 847.2,345.2 835.8,329.5 827.2,313.3 821.8,296.7 820.0,280.0 821.8,263.6 827.2,248.1 835.8,233.9 847.2,221.7 860.9,211.9 876.1,205.0 892.1,201.4 908.1,201.0 923.4,203.9 937.5,209.7 949.8,217.8 960.0,227.4 967.9,237.8 973.6,247.9 977.2,256.9 979.2,263.9 979.9,268.5" fill="none" stroke="#ff6eb4" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1068" cy="250" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1129" cy="303" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1157" cy="473" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1180" cy="498" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1083" cy="391" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="764" cy="358" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1147" cy="247" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1082" cy="146" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="830" cy="177" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="940" cy="360" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1194" cy="246" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="944" cy="398" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="802" cy="413" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="877" cy="126" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1124" cy="230" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="958" cy="263" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="843" cy="512" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="949" cy="201" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1140" cy="156" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="821" cy="436" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1066" cy="347" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="814" cy="187" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="750" cy="122" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="857" cy="516" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="860" cy="204" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1196" cy="205" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="898" cy="280" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="851" cy="396" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1198" cy="467" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1070" cy="224" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="843" cy="473" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="850" cy="316" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="902" cy="131" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="934" cy="332" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="834" cy="194" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="885" cy="153" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="919" cy="274" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1168" cy="428" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1050" cy="121" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1055" cy="467" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1112" cy="293" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="783" cy="278" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="931" cy="276" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="996" cy="476" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="911" cy="214" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="996" cy="361" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="1110" cy="210" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="779" cy="251" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="761" cy="503" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<circle cx="933" cy="326" r="3" fill="#ffdc78" fill-opacity=".88"/>
+<rect x="70" y="84" width="260" height="44" rx="22" fill="#ff6eb4"/>
+<text x="200" y="107" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="1" fill="#0a0e1a" text-anchor="middle" dominant-baseline="central">USMANJ-GRAPHICS</text>
+<text x="70" y="248" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" fill="#ffffff">Finger Tracer</text>
+<text x="70" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" fill="#c8d6eb">Draw a birthday card in the air — hand</text>
+<text x="70" y="376" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" fill="#c8d6eb">tracking</text>
+<line x1="70" y1="428" x2="300" y2="428" stroke="#ff6eb4" stroke-width="5"/>
+<text x="70" y="552" font-family="Consolas, 'Courier New', monospace" font-size="25" fill="#ff6eb4">C++ · OpenCV · MediaPipe ONNX</text>
+<text x="70" y="592" font-family="Consolas, 'Courier New', monospace" font-size="21" fill="#8c9bb4">github.com/UsmanJ-Graphics/happybirthday</text>
+</svg>
